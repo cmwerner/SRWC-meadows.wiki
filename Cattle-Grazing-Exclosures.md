@@ -3,7 +3,8 @@
 Block layout. Requires 5m x 10m fencing at any given time. Plot locations within block will be mostly randomly assigned, but due to the restrictions of fencing the late season and early season plots must both be adjacent to the full exclosure plot. 
 
 Because the Control 1 plot in the block design may still be partially avoided by cattle due to its proximity to the fences, we will set up an additional Control 2 plot ~5m away from each main block to ensure we are capturing full cattle impacts. We will set up an additional 1m x 1m total exclusion cage near to the Control 2 plot. 
-[Cabin Meadows grazing exclosure block layout.pdf](https://github.com/cmwerner/SRWC-meadows/files/11919496/Cabin.Meadows.grazing.exclosure.block.layout.pdf)
+
+![](https://github.com/cmwerner/SRWC-meadows/files/11919496/Cabin.Meadows.grazing.exclosure.block.layout.pdf)
 
 The plan for Year 1 is to have five blocks total, 2 blocks in the lower meadow and 3 blocks in the middle meadow. In the lower meadow we will have one block in a Darlingtonia-dominated area and one block in a more generic meadow. In the upper meadow we will have two blocks in Darlingtonia-dominated areas and one block in a more generic meadow. 
 
