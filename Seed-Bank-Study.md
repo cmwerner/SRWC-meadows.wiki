@@ -18,3 +18,5 @@ Some plots have spikerush (Eleocharis sp.) in them and were labeled as Juncus sp
 Cirsium sp. wasn't flowering, would be good to ID it later
 
 General linear entire leaves basal rosette (fairly upright) were ID'ed as Bistoria bistortoides but might be multiple species and would be good to ID later in the season. 
+
+10 plots (RF 1-6, CM 7 - 10) were sampled with CW present, the rest were sampled by the capstone group alone. 
