@@ -1,4 +1,4 @@
-## Layout and Plan
+# Layout and Plan
 
 Block layout. Requires 5m x 10m fencing at any given time. Plot locations within block will be mostly randomly assigned, but due to the restrictions of fencing the late season and early season plots must both be adjacent to the full exclosure plot. 
 
@@ -9,3 +9,8 @@ Because the Control 1 plot in the block design may still be partially avoided by
 The plan for Year 1 is to have five blocks total, 2 blocks in the lower meadow and 3 blocks in the middle meadow. In the lower meadow we will have one block in a Darlingtonia-dominated area and one block in a more generic meadow. In the upper meadow we will have two blocks in Darlingtonia-dominated areas and one block in a more generic meadow. 
 
 Next year we plan to maintain three of these blocks to examine multi-year impacts of cattle exclusion, and add additional blocks in other meadow areas to capture a broader range of site- and timing-based impacts. 
+
+# Exclosure establishment 07-05-21
+
+### Species ID notes
+unk Liliaceae is Reed Lily (Hastingsian alba)
