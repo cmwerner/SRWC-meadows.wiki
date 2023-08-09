@@ -22,3 +22,6 @@ General linear entire leaves basal rosette (fairly upright) were ID'ed as Bistor
 10 plots (RF 1-6, CM 7 - 10) were sampled with CW present, the rest were sampled by the capstone group alone. 
 
 I think cinquefoil sp. is Potentilla gracilis. The most common sedge is potentially Carex spectabilis, although that isn't on the Kangaroo Lake survey. 
+
+# Greenhouse set up
+August 9, 2023
