@@ -26,5 +26,7 @@ I think cinquefoil sp. is Potentilla gracilis. The most common sedge is potentia
 # Greenhouse set up
 August 9, 2023
 
+![image](https://github.com/cmwerner/SRWC-meadows/assets/138835343/833c3eb3-3dd7-41bb-8d6a-c29be4400d81)
+
 [SRWC Seedbank Project - Greenhouse Layout.pdf](https://github.com/cmwerner/SRWC-meadows/files/12308082/SRWC.Seedbank.Project.-.Greenhouse.Layout.pdf)
 
