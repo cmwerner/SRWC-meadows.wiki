@@ -16,3 +16,6 @@ Next year we plan to maintain three of these blocks to examine multi-year impact
 
 ### Species ID notes
 unk Liliaceae is Reed Lily (Hastingsian alba)
+
+# Data collected
+Before establishing cattle exclosures and at the end of the study 9/18/23 we visually estimated percent cover of vegetation, animal disturbance, litter, bare ground, rock, large woody debris, and water. We additionally estimated cover of Darlingtonia in the blocks with Darlingtonia present. We measured vegetation heights at 4 points per plot and also recorded percent of plot actively grazed, and types of animal disturbance present. 
