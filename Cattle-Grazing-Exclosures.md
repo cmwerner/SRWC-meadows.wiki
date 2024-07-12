@@ -11,7 +11,7 @@ The plan for Year 1 is to have five blocks total, 2 blocks in the lower meadow a
 
 Next year we plan to maintain three of these blocks to examine multi-year impacts of cattle exclusion, and add additional blocks in other meadow areas to capture a broader range of site- and timing-based impacts. 
 
-# Exclosure establishment 07-05-21
+# Exclosure establishment 07-05-23
 ![IMG_1587](https://github.com/cmwerner/SRWC-meadows/assets/24254332/1f779590-659a-48aa-8978-416e20851fe6)
 
 ### Species ID notes
@@ -19,3 +19,6 @@ unk Liliaceae is Reed Lily (Hastingsian alba)
 
 # Data collected
 Before establishing cattle exclosures and at the end of the study 9/18/23 we visually estimated percent cover of vegetation, animal disturbance, litter, bare ground, rock, large woody debris, and water. We additionally estimated cover of Darlingtonia in the blocks with Darlingtonia present. We measured vegetation heights at 4 points per plot and also recorded percent of plot actively grazed, and types of animal disturbance present. 
+
+# Exclosure establishment 07-01-24
+Added four blocks in Rock fence, reset fences for all five blocks in Cabin Meadows
