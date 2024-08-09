@@ -22,3 +22,7 @@ Before establishing cattle exclosures and at the end of the study 9/18/23 we vis
 
 # Exclosure establishment 07-01-24
 Added four blocks in Rock fence, reset fences for all five blocks in Cabin Meadows
+Switched fences on August 7th 2024, collected data
+
+# Notes for next year
+We will need new fiberglass poles next year, as many are broken
