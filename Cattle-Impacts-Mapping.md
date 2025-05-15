@@ -14,7 +14,7 @@
 * At Least 10 plots a day and forty plots a week = 200 plots surveyed
 * Each plot was surveyed twice (replication)
  
-
+![IMG_3447](https://github.com/user-attachments/assets/e7af0310-6d03-4be1-b918-d0a6194d8c50)
 
 **Animal disturbance surveys at each plot:**
 * Use Garmin device or the Avenza app on smartphone to locate plot points
