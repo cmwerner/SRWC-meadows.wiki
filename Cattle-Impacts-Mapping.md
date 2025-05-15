@@ -12,7 +12,7 @@
 * At Least 10 plots a day and forty plots a week = 200 plots surveyed
 * Each plot was surveyed twice (replication) 
 
-**Animal disturbance survey @ each plot: **
+**Animal disturbance surveys at each plot:**
 * Use Garmin device or the Avenza app on smartphone to locate plot points
 * Use transect tape to measure 10m diameter(5 meter radius) circular plots
 * Use flags to mark boundaries of plot
@@ -22,7 +22,7 @@
 * The goal of each animal disturbance survey is to assesses whether or not cattle are present
 * **Site Classification**; Riparian, stream adjacent, wet meadow, dry meadow
 * **Approximate percentages**; canopy cover, herbaceous cover, bare ground, trampling impact, grazing intensity, quantity of Darliogntonia, and if any are grazed
-* **Counts of manure piles **
+* **Counts of manure piles**
 * Approx.** distance/aspect to stream and BDA**
 * Record **any noticeable impact to nearby streams** (scale:high, med, & low)
 
