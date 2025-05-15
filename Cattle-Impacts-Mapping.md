@@ -26,3 +26,10 @@
 * Approx. **distance/aspect to stream and BDA**
 * Record **any noticeable impact to nearby streams** (scale:high, med, & low)
 
+**Field Safety** 
+* bringing plenty of water
+* bringing a first aid kit 
+* bringing bear mace
+* taking breaks during high heat 
+* SPOT satellite communication device to communicate with advisors about our departure/return, and in case of emergency
+
