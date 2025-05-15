@@ -5,6 +5,7 @@
 * dispersed between either watershed
 * Points are the center of my plots 
 * 10 meter circular plots 
+
 **Timeline:**
 * Pilot study(late june 17-25) 
 * Data collection starts July 14 - August 14th
