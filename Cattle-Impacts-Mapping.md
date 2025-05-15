@@ -23,6 +23,6 @@
 * **Site Classification**; Riparian, stream adjacent, wet meadow, dry meadow
 * **Approximate percentages**; canopy cover, herbaceous cover, bare ground, trampling impact, grazing intensity, quantity of Darliogntonia, and if any are grazed
 * **Counts of manure piles**
-* Approx.** distance/aspect to stream and BDA**
+* Approx. **distance/aspect to stream and BDA**
 * Record **any noticeable impact to nearby streams** (scale:high, med, & low)
 
