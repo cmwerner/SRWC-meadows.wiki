@@ -13,7 +13,9 @@
 * Data collection starts July 14 - August 14th
 * At Least 10 plots a day and forty plots a week = 200 plots surveyed
 * Each plot was surveyed twice (replication)
- 
+
+![IMG_3165](https://github.com/user-attachments/assets/98066655-e38a-4c00-b742-b0671955d493)
+
 ![IMG_3447](https://github.com/user-attachments/assets/e7af0310-6d03-4be1-b918-d0a6194d8c50)
 
 **Animal disturbance surveys at each plot:**
