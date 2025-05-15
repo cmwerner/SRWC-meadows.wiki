@@ -1,6 +1,6 @@
 ## Courtney's Capstone, starting summer 2025
 
-![](https://mail.google.com/mail/u/1?ui=2&ik=022392a647&attid=0.3&permmsgid=msg-a:r5022616779237912150&th=196abcc1c4de5de8&view=att&disp=safe&realattid=f_madhj8yl3&zw)
+![Layout4](https://github.com/user-attachments/assets/31ffd885-d888-40cb-8a36-ceb5c4436c08)
 
 **Creation of my plots:** 
 * 100-150 randomly generated points from ArcGIS
