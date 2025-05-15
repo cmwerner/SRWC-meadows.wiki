@@ -12,7 +12,9 @@
 * Pilot study(late june 17-25) 
 * Data collection starts July 14 - August 14th
 * At Least 10 plots a day and forty plots a week = 200 plots surveyed
-* Each plot was surveyed twice (replication) 
+* Each plot was surveyed twice (replication)
+ 
+
 
 **Animal disturbance surveys at each plot:**
 * Use Garmin device or the Avenza app on smartphone to locate plot points
