@@ -2,7 +2,7 @@
 
 **Creation of my plots:** 
 * 100-150 randomly generated points from ArcGIS
-* dispersed between either watershed
+* Dispersed between either watershed
 * Points are the center of my plots 
 * 10 meter circular plots 
 
@@ -27,9 +27,9 @@
 * Record **any noticeable impact to nearby streams** (scale:high, med, & low)
 
 **Field Safety** 
-* bringing plenty of water
-* bringing a first aid kit 
-* bringing bear mace
-* taking breaks during high heat 
-* SPOT satellite communication device to communicate with advisors about our departure/return, and in case of emergency
+* Bringing plenty of water
+* Bringing a first aid kit 
+* Bringing bear mace
+* Taking breaks during high heat 
+* Always carrying the SPOT satellite communication device to alert advisors of our departure/return, and in case of emergency
 
