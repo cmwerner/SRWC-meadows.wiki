@@ -1,6 +1,6 @@
 ## Courtney's Capstone (Summer 2025)
 
-[MeadowsPlotPoints (3).pdf](https://github.com/user-attachments/files/21946158/MeadowsPlotPoints.3.pdf)
+![IMG_4330](https://github.com/user-attachments/assets/2c95866f-6589-4f75-8e41-a3a20b6ba6d6)
 
 **Creation of my plots:** 
 * 149 randomly generated points from ArcGIS
