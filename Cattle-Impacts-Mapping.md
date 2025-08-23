@@ -57,6 +57,6 @@
 * Taking breaks during high heat 
 * Always carrying the SPOT satellite communication device to alert advisors of our departure/return, and in case of emergency
 
-**Data Entry**
+**Data entry, daily plan, etc.**
 (As of 8/22/25)
 [Capstone  (2).xlsx](https://github.com/user-attachments/files/21946220/Capstone.2.xlsx)
