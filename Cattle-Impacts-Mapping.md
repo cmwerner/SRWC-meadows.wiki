@@ -14,7 +14,7 @@
 * Initial plot data collection (8/4/25-8/19/25)
 * Resampling 50 plots in the late season (9/8/25-9/10/25)
 
-**Animal disturbance surveys at each plot:**
+**Protocol for animal disturbance surveys at each plot:**
 * Orient to coordinates of random plot point using the Garmin device 
 * Using the point as the center create a 10 meter diameter circle plot with transect tape and mark the outer diameter with flags starting with North to South then East to West
 * Begin filling out the datasheet note the plot number, subwatershed (Cabin Meadows/Rock Fence), date, and the time. 
