@@ -48,7 +48,7 @@
 
 
 ![IMG_3165](https://github.com/user-attachments/assets/98066655-e38a-4c00-b742-b0671955d493)
-![IMG_3447](https://github.com/user-attachments/assets/e7af0310-6d03-4be1-b918-d0a6194d8c50)
+
 
 **Field Safety** 
 * Bringing plenty of water
@@ -57,3 +57,6 @@
 * Taking breaks during high heat 
 * Always carrying the SPOT satellite communication device to alert advisors of our departure/return, and in case of emergency
 
+**Data Entry**
+(As of 8/22/25)
+[Capstone  (2).xlsx](https://github.com/user-attachments/files/21946220/Capstone.2.xlsx)
